@@ -12,12 +12,14 @@ This is a class project code in JAVA with usage of Thimeleaf and an external MYS
 * Redesign the app to a Dribble.com style.
 * SetUp Kerberos and errors within views according to the mission paper
 
+### DATABASE MODEL
+![](https://github.com/jhabaa/Bibliotheque/blob/main/MPD.png)
 ### ScreenShoots
 Here are some Screenshoots
 ![](https://github.com/jhabaa/Bibliotheque/blob/main/1.png)
 ![](https://github.com/jhabaa/Bibliotheque/blob/main/2.png)
 ![](https://github.com/jhabaa/Bibliotheque/blob/main/4.png)
 ### Mission Paper
-![](https://github.com/jhabaa/Bibliotheque/blob/main/3.png)
+![](https://github.com/jhabaa/Bibliotheque/blob/main/consignes.png)
 
 ### Note : 14/20
